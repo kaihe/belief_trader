@@ -1,0 +1,4 @@
+version: 1
+display_name: "Manage Beliefs"
+short_description: "Maintain the 5-slot belief book from research without submitting orders"
+default_prompt: "Use $manage-beliefs to review research reports and active positions, then update the belief book with at most 5 active + pending beliefs."

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Narrative Trading Dashboard</title>
+  <link rel="stylesheet" href="/styles.css?v=20260604-5">
+</head>
+<body>
+  <header>
+    <div>
+      <p class="eyebrow">Paper trading control room</p>
+      <h1>Narrative Trading Dashboard</h1>
+      <p id="updated">Loading shared database...</p>
+    </div>
+    <button id="refresh">Refresh</button>
+  </header>
+  <main>
+    <section class="calendar">
+      <div>
+        <p class="eyebrow">Daily ledger</p>
+        <h2>Choose a dashboard date</h2>
+        <p id="date-note" class="muted">Narratives, research, and trade plans follow the selected day.</p>
+      </div>
+      <div class="calendar-controls">
+        <button id="previous-date" aria-label="Previous available date">&larr;</button>
+        <input id="dashboard-date" type="date" aria-label="Dashboard date">
+        <button id="next-date" aria-label="Next available date">&rarr;</button>
+      </div>
+    </section>
+    <section id="summary" class="summary"></section>
+    <nav>
+      <button class="tab active" data-tab="portfolio">Trade</button>
+      <button class="tab" data-tab="research">Research</button>
+      <button class="tab" data-tab="top-story">Top Story</button>
+      <button class="tab" data-tab="narrative">Narratives</button>
+    </nav>
+    <section id="portfolio" class="panel active"></section>
+    <section id="research" class="panel"></section>
+    <section id="top-story" class="panel"></section>
+    <section id="narrative" class="panel"></section>
+  </main>
+  <script src="/app.js?v=20260604-5"></script>
+</body>
+</html>

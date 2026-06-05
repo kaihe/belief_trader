@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rank Market Narratives"
+  short_description: "Merge and rank the top five market stories"
+  default_prompt: "Use $rank-market-narratives to merge similar database narratives and persist the top five research leads."

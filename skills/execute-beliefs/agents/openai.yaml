@@ -1,0 +1,4 @@
+version: 1
+display_name: "Execute Beliefs"
+short_description: "Scan belief triggers and submit Alpaca paper orders when enabled"
+default_prompt: "Use $execute-beliefs after $manage-beliefs to scan active and pending beliefs against market prices, then submit triggered paper orders only when requested."

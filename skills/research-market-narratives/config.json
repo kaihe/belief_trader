@@ -1,0 +1,15 @@
+{
+  "time_horizon": "medium-to-long term (several weeks to a few quarters)",
+  "max_iterations": 4,
+  "min_sub_questions": 3,
+  "max_sub_questions": 6,
+  "max_queries": 8,
+  "results_per_query": 3,
+  "max_pages": 16,
+  "max_excerpt_chars": 8000,
+  "min_sources": 5,
+  "confidence_threshold": 60,
+  "require_contradictory_evidence": true,
+  "research_model": "claude-haiku-4-5",
+  "synthesis_model": "claude-opus-4-8"
+}

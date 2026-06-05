@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "narrative-trading-skills"
+version = "0.1.0"
+description = "Skill-based market narrative research and paper-trading pipeline"
+requires-python = ">=3.11"
+dependencies = [
+  "google-genai>=1.0.0",
+]
+
+[project.scripts]
+dashboard = "dashboard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+dashboard = ["static/*.html", "static/*.css", "static/*.js"]
